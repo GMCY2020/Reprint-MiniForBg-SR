@@ -1,0 +1,63 @@
+{
+	"contentrating" : "Everyone",
+	"description" : "米哈游\n实时渲染显示角色动态图背景\n\n可自定义背景图片\n可自定义背景颜色\n测试~",
+	"file" : "index.html",
+	"general" : 
+	{
+		"properties" : 
+		{
+			"role" : 
+			{
+				"index" : 1,
+				"options" : 
+				[
+					{
+						"label" : "昔涟1",
+						"value" : "kv37"
+					},
+					{
+						"label" : "昔涟2",
+						"value" : "xilian"
+					}
+				],
+				"order" : 101,
+				"text" : "角色",
+				"type" : "combo",
+				"value" : "kv37"
+			},
+			"schemecolor" : 
+			{
+				"order" : 0,
+				"text" : "ui_browse_properties_scheme_color",
+				"type" : "color",
+				"value" : "1, 0.777, 0.898"
+			},
+			"selfbgpath" : 
+			{
+				"condition" : "showbg.value == false",
+				"fileType" : "image",
+				"index" : 2,
+				"order" : 102,
+				"text" : "自定义背景图片",
+				"type" : "file",
+				"value" : ""
+			},
+			"showbg" : 
+			{
+				"index" : 0,
+				"order" : 100,
+				"text" : "显示默认背景图片",
+				"type" : "bool",
+				"value" : true
+			}
+		}
+	},
+	"ratingsex" : "none",
+	"ratingviolence" : "none",
+	"snapshotformat" : 0,
+	"snapshotoverlay" : "",
+	"tags" : [ "Game" ],
+	"title" : "米哈游可切换角色背景动态壁纸",
+	"type" : "web",
+	"version" : 1
+}
